@@ -20,4 +20,4 @@ This concludes how beginning game has changed we will leave the rest for you to 
 
 Lots of recipes have been changed so you will have to look through JEI for changes. These changes were made so players have to dabble in each mod instead of just playing through one mod to get to endgame. Speaking of endgame we have also have added endgame goals such as creative energy cell, creative portable tank and many others.
 
-
+### We will be adding more things to this wiki soon.
