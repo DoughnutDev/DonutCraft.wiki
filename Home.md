@@ -14,7 +14,9 @@ To get better armor starting off you can also use a mod that is included in the 
 
 This concludes how beginning game has changed we will leave the rest for you to figure out.
 
-————————————————————————————————————————
+
+
+
 
 ## Snippet about Recipe Changes:
 
