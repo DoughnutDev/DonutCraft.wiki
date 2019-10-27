@@ -22,7 +22,7 @@ Lots of recipes have been changed so you will have to look through JEI for chang
 
 So when you get enough resources and you start wanting to acquire more tech. You will need to create a coal coke oven from Immersive Engineering and a Blast Furnace. This will allow you to get steel. Once you get this you will need to create a assembly table and lasers from Buildcraft and you will also need to create a Rock Crusher from RailCraft. These are all the required machines to start your progression into later.
 
-We don't want to give you to much information because we want you the player to have to figure it out. But because of all the changes we need to guide you a little bit through some of the changes we have made to your traditional progression.
+We don't want to give you to much information because we want you the player to have to figure it out. But because of all the changes we need to guide you a little bit through some of the early game progression.
 
 If you need any help please join the Discord https://discord.gg/bRyNsQU
 
